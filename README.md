@@ -1,6 +1,6 @@
 <!-- ═══════════════════════════ BANNER ═══════════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:3d59a1,100:7aa2f7&height=220&section=header&text=Andr%C3%A9s%20Calva&fontSize=60&fontColor=c0caf5&fontAlignY=38&desc=Full%20Stack%20Developer%20%E2%80%A2%20Cloud%20%26%20AWS&descSize=18&descAlignY=58&animation=fadeIn" alt="Andrés Calva" width="100%" />
+  <img src="./assets/header.svg" alt="Andrés Calva — Full Stack Developer · Cloud & AWS" width="100%" />
 </p>
 
 <p align="center">
@@ -116,5 +116,5 @@ const andres = {
 
 <!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,50:3d59a1,100:1a1b27&height=120&section=footer" alt="footer" width="100%" />
+  <img src="./assets/footer.svg" alt="footer" width="100%" />
 </p>
