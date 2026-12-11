@@ -56,22 +56,6 @@ const andres = {
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🔗 <a href="https://github.com/andres-ctz/aws-url-shortener">aws-url-shortener</a></h3>
-      <p>Acortador de enlaces con <b>FastAPI</b>, <b>Amazon S3</b>, <b>DynamoDB</b> y <b>EC2</b>.</p>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-      <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>🧩 <a href="https://github.com/andres-ctz/actividad-cloud-microservicios">actividad-cloud-microservicios</a></h3>
-      <p>4 APIs en <b>Python, Java, Go y JavaScript</b> con SQLite, orquestadas con <b>Docker Compose</b>.</p>
-      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-      <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" />
-      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
       <h3>🎓 <a href="https://github.com/andres-ctz/App_Maestria">App_Maestria</a></h3>
       <p>Aplicación web desarrollada con <b>TypeScript</b>.</p>
       <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
@@ -80,6 +64,22 @@ const andres = {
       <h3>♻️ <a href="https://github.com/andres-ctz/ecoraee-cloud">ecoraee-cloud</a></h3>
       <p>Proyecto cloud desarrollado con <b>JavaScript</b>.</p>
       <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧩 <a href="https://github.com/andres-ctz/actividad-cloud-microservicios">actividad-cloud-microservicios</a></h3>
+      <p>4 APIs en <b>Python, Java, Go y JavaScript</b> con SQLite, orquestadas con <b>Docker Compose</b>.</p>
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+      <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" />
+      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔗 <a href="https://github.com/andres-ctz/aws-url-shortener">aws-url-shortener</a></h3>
+      <p>Acortador de enlaces con <b>FastAPI</b>, <b>Amazon S3</b>, <b>DynamoDB</b> y <b>EC2</b>.</p>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+      <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" />
     </td>
   </tr>
 </table>
