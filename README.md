@@ -1,16 +1,14 @@
-## Hi there 👋
+# ¡Hola! Soy Andrés 👋
 
-<!--
-**andres-ctz/andres-ctz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Desarrollador apasionado por [tu área: web, backend, datos...]
+🌱 Actualmente aprendiendo: [tecnología]
+📫 Contáctame: [tu correo o LinkedIn]
 
-Here are some ideas to get you started:
+## 🛠️ Tecnologías
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📊 Estadísticas
+![Stats](https://github-readme-stats.vercel.app/api?username=andres-ctz&show_icons=true&theme=tokyonight)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=andres-ctz&layout=compact&theme=tokyonight)
