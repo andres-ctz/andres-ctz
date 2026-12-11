@@ -1,8 +1,8 @@
 # ¡Hola! Soy Andrés 👋
 
-🚀 Desarrollador apasionado por [tu área: web, backend, datos...]
-🌱 Actualmente aprendiendo: [tecnología]
-📫 Contáctame: [tu correo o LinkedIn]
+🚀 Desarrollador apasionado por [Desarrollo web FULL STACK]
+🌱 Actualmente aprendiendo: [Sistemas de la Información]
+📫 Contáctame: [COMING SOON]
 
 ## 🛠️ Tecnologías
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
